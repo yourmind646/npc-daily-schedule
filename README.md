@@ -5,7 +5,8 @@
 > **Индустриальный кейс:** Дизайнер открытого мира — NPC стоят на месте 24/7  
 > **Студент:** Евдокимов Дмитрий Денисович, группа ИВТ-465 · **Руководитель:** Колесников Никита Сергеевич
 
-**Пояснительная записка:** `docs/report/` (ГОСТ `.docx` и `.pdf`) · **Презентация:** `docs/defense/` · **Unity:** `6000.6.10f1` (URP + AI Navigation 2.0)
+**Демо-видео (полные сутки + Baseline):** [Смотреть на Google Диске](https://drive.google.com/file/d/1vXuTw_xf8EBJ3gx_6SnNkm-41UhuXUP4/view?usp=sharing) · **Готовый Linux-билд:** [Release v1.0](https://github.com/yourmind646/npc-daily-schedule/releases/tag/v1.0)  
+**Пояснительная записка:** `docs/report/` (ГОСТ `.docx` и `.pdf`) · **Презентация:** `docs/defense/` (`.pptx`) · **Unity:** `6000.6.10f1` (URP + AI Navigation 2.0)
 
 ![Утренний обзор деревни — лавка Бориса открыта](docs/img/scene_01_morning_overview.png)
 
@@ -66,7 +67,7 @@ UnityProject/          Unity 6 проект (URP, AI Navigation 2.0, Input Syste
 blender/               Скрипт процедурной генерации 3D-ассетов (Blender 5.3)
 docs/
   adr/                 Архитектурные решения (ADR-0001..0003)
-  defense/             Презентация к защите (.pptx и .pdf)
+  defense/             Презентация к защите (.pptx)
   img/                 Скриншоты сцены и инженерные диаграммы (300 DPI)
   report/              Разделы записки (00–05) + готовые ГОСТ .docx и .pdf
   architecture.md      Архитектура и Mermaid-диаграммы
