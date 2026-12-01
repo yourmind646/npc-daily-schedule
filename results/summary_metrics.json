@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "days_simulated": 3,
+  "proposed_total_transitions_logged": 116,
+  "boris_actions_per_day": 8.0,
+  "boris_distance_per_day_m": 85.47,
+  "boris_fsm_transitions_3days": 41,
+  "proposed_mean_actions_per_day": 6.666666666666667,
+  "baseline_mean_actions_per_day": 0.0,
+  "proposed_mean_distance_per_day_m": 75.57666666666667,
+  "nav_path_success_rate": 1.0,
+  "scalability_3_agents_ms": 0.358,
+  "scalability_50_agents_ms": 0.688,
+  "scalability_50_agents_fps": 1453.5,
+  "scalability_50_eval_us": 16.55
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.4138319">
+  <test-suite type="TestSuite" id="1013" name="UnityProject" fullname="UnityProject" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.413832" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1019" name="GameAI.Tests.PlayMode.dll" fullname="/home/kaneki/Documents/ВУЗ/ИИИ/npc-daily-schedule/UnityProject/Library/ScriptAssemblies/GameAI.Tests.PlayMode.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.407729" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="369723" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1020" name="GameAI" fullname="GameAI" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.406951" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1021" name="Tests" fullname="GameAI.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.406549" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1022" name="PlayMode" fullname="GameAI.Tests.PlayMode" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.406222" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1016" name="VillagePlayModeTests" fullname="GameAI.Tests.PlayMode.VillagePlayModeTests" classname="GameAI.Tests.PlayMode.VillagePlayModeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.405031" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1017" name="Experiment01_ProposedVsBaseline_ThreeDaysSimulation" fullname="GameAI.Tests.PlayMode.VillagePlayModeTests.Experiment01_ProposedVsBaseline_ThreeDaysSimulation" methodname="Experiment01_ProposedVsBaseline_ThreeDaysSimulation" classname="GameAI.Tests.PlayMode.VillagePlayModeTests" runstate="Runnable" seed="1706342025" result="Passed" start-time="2026-12-01 14:15:54Z" end-time="2026-12-01 14:16:54Z" duration="60.136844" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="Experiment02_ScalabilityBenchmark_3To50Agents" fullname="GameAI.Tests.PlayMode.VillagePlayModeTests.Experiment02_ScalabilityBenchmark_3To50Agents" methodname="Experiment02_ScalabilityBenchmark_3To50Agents" classname="GameAI.Tests.PlayMode.VillagePlayModeTests" runstate="Runnable" seed="1164227513" result="Passed" start-time="2026-12-01 14:16:54Z" end-time="2026-12-01 14:16:54Z" duration="0.257032" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /home/kaneki/.config/unity3d/DefaultCompany/UnityProject/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

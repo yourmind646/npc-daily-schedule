@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Passed" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.0414323">
+  <test-suite type="TestSuite" id="1000" name="UnityProject" fullname="UnityProject" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.041432" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1016" name="GameAI.Tests.EditMode.dll" fullname="/home/kaneki/Documents/ВУЗ/ИИИ/npc-daily-schedule/UnityProject/Library/ScriptAssemblies/GameAI.Tests.EditMode.dll" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.034956" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="366879" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1017" name="GameAI" fullname="GameAI" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.034611" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1018" name="Tests" fullname="GameAI.Tests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.034456" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1019" name="EditMode" fullname="GameAI.Tests.EditMode" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.034301" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="DailyScheduleResolverTests" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.029115" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1008" name="ClockModel_AdvancesPastMidnight_IncrementsDayAndFiresEvents" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.ClockModel_AdvancesPastMidnight_IncrementsDayAndFiresEvents" methodname="ClockModel_AdvancesPastMidnight_IncrementsDayAndFiresEvents" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="1617912403" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.012443" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="ClockModel_WhenPaused_DoesNotAdvance" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.ClockModel_WhenPaused_DoesNotAdvance" methodname="ClockModel_WhenPaused_DoesNotAdvance" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="1449703388" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000224" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="ComputeDayCoverage_FullMerchantSchedule_Is100Percent" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.ComputeDayCoverage_FullMerchantSchedule_Is100Percent" methodname="ComputeDayCoverage_FullMerchantSchedule_Is100Percent" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="483102380" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000857" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="ContainsHour_MidnightWrapRange_MatchesLateNightAndEarlyMorning" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.ContainsHour_MidnightWrapRange_MatchesLateNightAndEarlyMorning" methodname="ContainsHour_MidnightWrapRange_MatchesLateNightAndEarlyMorning" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="287651523" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000461" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="CountDailyTransitions_ReturnsEightDistinctActionsPerDay" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.CountDailyTransitions_ReturnsEightDistinctActionsPerDay" methodname="CountDailyTransitions_ReturnsEightDistinctActionsPerDay" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="52214377" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000210" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="NpcStateLabels_ReturnsNonEmptyRussianTextForAllStates" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.NpcStateLabels_ReturnsNonEmptyRussianTextForAllStates" methodname="NpcStateLabels_ReturnsNonEmptyRussianTextForAllStates" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="1919508916" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000427" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="Resolve_EmptySchedule_ReturnsNullSafely" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.Resolve_EmptySchedule_ReturnsNullSafely" methodname="Resolve_EmptySchedule_ReturnsNullSafely" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="362671854" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000603" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="Resolve_OverlappingEntries_SelectsHigherPriority" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.Resolve_OverlappingEntries_SelectsHigherPriority" methodname="Resolve_OverlappingEntries_SelectsHigherPriority" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="364703098" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000197" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="Resolve_ReturnsExpectedActivityAcrossFullDay" fullname="GameAI.Tests.EditMode.DailyScheduleResolverTests.Resolve_ReturnsExpectedActivityAcrossFullDay" methodname="Resolve_ReturnsExpectedActivityAcrossFullDay" classname="GameAI.Tests.EditMode.DailyScheduleResolverTests" runstate="Runnable" seed="1114055613" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000881" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1011" name="StateMachineTests" fullname="GameAI.Tests.EditMode.StateMachineTests" classname="GameAI.Tests.EditMode.StateMachineTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.004190" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1012" name="Fire_KnownTrigger_ChangesStateAndIncrementsCounter" fullname="GameAI.Tests.EditMode.StateMachineTests.Fire_KnownTrigger_ChangesStateAndIncrementsCounter" methodname="Fire_KnownTrigger_ChangesStateAndIncrementsCounter" classname="GameAI.Tests.EditMode.StateMachineTests" runstate="Runnable" seed="839135644" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.002198" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="Fire_UnknownTrigger_KeepsState" fullname="GameAI.Tests.EditMode.StateMachineTests.Fire_UnknownTrigger_KeepsState" methodname="Fire_UnknownTrigger_KeepsState" classname="GameAI.Tests.EditMode.StateMachineTests" runstate="Runnable" seed="220622972" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000164" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="TrySetState_DifferentState_RecordsReasonAndFiresDetailedEvent" fullname="GameAI.Tests.EditMode.StateMachineTests.TrySetState_DifferentState_RecordsReasonAndFiresDetailedEvent" methodname="TrySetState_DifferentState_RecordsReasonAndFiresDetailedEvent" classname="GameAI.Tests.EditMode.StateMachineTests" runstate="Runnable" seed="2018090675" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000382" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="TrySetState_SameState_ReturnsFalseAndDoesNotInvokeEvent" fullname="GameAI.Tests.EditMode.StateMachineTests.TrySetState_SameState_ReturnsFalseAndDoesNotInvokeEvent" methodname="TrySetState_SameState_ReturnsFalseAndDoesNotInvokeEvent" classname="GameAI.Tests.EditMode.StateMachineTests" runstate="Runnable" seed="692933044" result="Passed" start-time="2026-12-01 14:13:00Z" end-time="2026-12-01 14:13:00Z" duration="0.000205" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /home/kaneki/.config/unity3d/DefaultCompany/UnityProject/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
