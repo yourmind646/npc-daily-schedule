@@ -4,8 +4,8 @@
 ФГБОУ ВО «ВолгГТУ» (ФЭВТ, кафедра САПРиПК).
 
 Создаёт:
-  1) docs/report/Kursovaya_rabota_Tema_07_Evdokimov.docx  (полноценный редактируемый ГОСТ Word)
-  2) docs/report/Kursovaya_rabota_Tema_07_Evdokimov.pdf   (эталонный PDF для печати и визуальной проверки)
+  1) docs/report/Kursovaya_rabota_Tema_09_Evdokimov.docx  (полноценный редактируемый ГОСТ Word)
+  2) docs/report/Kursovaya_rabota_Tema_09_Evdokimov.pdf   (эталонный PDF для печати и визуальной проверки)
 
 Все экспериментальные числа подтягиваются автоматически из results/summary_metrics.json
 и CSV-логов в results/raw/.
@@ -330,7 +330,7 @@ def build_docx(metrics, df_ab, df_sc, df_tr, toc_pages):
     add_p(doc, "по дисциплине «Игровой искусственный интеллект»", WD_ALIGN_PARAGRAPH.CENTER, 0, 14, False, line_spacing=1.15, space_after=16)
     add_p(doc, "на тему «Разработка системы игрового искусственного интеллекта для управления распорядком дня неигрового персонажа»",
           WD_ALIGN_PARAGRAPH.CENTER, 0, 14, True, line_spacing=1.25, space_after=8)
-    add_p(doc, "Тема № 7 (№ 9 в приказе)", WD_ALIGN_PARAGRAPH.CENTER, 0, 14, False, line_spacing=1.15, space_after=30)
+    add_p(doc, "Тема № 9", WD_ALIGN_PARAGRAPH.CENTER, 0, 14, False, line_spacing=1.15, space_after=30)
 
     add_p(doc, "Студент: Евдокимов Дмитрий Денисович", WD_ALIGN_PARAGRAPH.LEFT, 0, 14, False, line_spacing=1.35)
     add_p(doc, "Группа ИВТ-465", WD_ALIGN_PARAGRAPH.LEFT, 0, 14, False, line_spacing=1.35, space_after=6)
@@ -363,7 +363,7 @@ def build_docx(metrics, df_ab, df_sc, df_tr, toc_pages):
 
     add_p(doc, "Студент: Евдокимов Дмитрий Денисович                                         Группа ИВТ-465",
           WD_ALIGN_PARAGRAPH.LEFT, 0, 13, False, line_spacing=1.25, space_after=8)
-    add_p(doc, "1. Тема: «Разработка системы игрового искусственного интеллекта для управления распорядком дня неигрового персонажа» (тема № 7, приказ № 9).",
+    add_p(doc, "1. Тема: «Разработка системы игрового искусственного интеллекта для управления распорядком дня неигрового персонажа» (тема № 9).",
           WD_ALIGN_PARAGRAPH.JUSTIFY, 0, 13, False, line_spacing=1.25, space_after=4)
     add_p(doc, "2. Срок представления работы к защите: «16» декабря 2026 г.",
           WD_ALIGN_PARAGRAPH.LEFT, 0, 13, False, line_spacing=1.25, space_after=4)
@@ -675,7 +675,7 @@ if (NavAgent.SetDestination(targetPos)) NavPathSuccessCount++;
     for idx, src in enumerate(sources, 1):
         add_p(doc, f"{idx}. {src}", align=WD_ALIGN_PARAGRAPH.JUSTIFY, indent_cm=0, size_pt=13, line_spacing=1.25, space_after=4)
 
-    out_docx = os.path.join(OUT_DIR, "Kursovaya_rabota_Tema_07_Evdokimov.docx")
+    out_docx = os.path.join(OUT_DIR, "Kursovaya_rabota_Tema_09_Evdokimov.docx")
     doc.save(out_docx)
     print(f"[Report] Saved DOCX to {out_docx}")
     return out_docx
@@ -727,7 +727,7 @@ def build_html(metrics, df_sc, toc_pages):
 <html lang="ru">
 <head>
 <meta charset="utf-8" />
-<title>Курсовая работа — Тема № 7 — Евдокимов Д. Д.</title>
+<title>Курсовая работа — Тема № 9 — Евдокимов Д. Д.</title>
 <style>
   @page {{
     size: A4 portrait;
@@ -799,7 +799,7 @@ def build_html(metrics, df_sc, toc_pages):
     <div class="bold" style="margin-top:14pt; line-height:1.25;">
       на тему «Разработка системы игрового искусственного интеллекта для управления распорядком дня неигрового персонажа»
     </div>
-    <div style="margin-top:6pt;">Тема № 7 (№ 9 в приказе)</div>
+    <div style="margin-top:6pt;">Тема № 9</div>
   </div>
   <div style="margin-top:26pt; line-height:1.4;">
     Студент: Евдокимов Дмитрий Денисович<br/>
@@ -847,7 +847,7 @@ def build_html(metrics, df_sc, toc_pages):
   <div style="display:flex; justify-content:space-between; margin-bottom:10pt;">
     <span>Студент: Евдокимов Дмитрий Денисович</span><span>Группа ИВТ-465</span>
   </div>
-  <p class="noindent">1. Тема: «Разработка системы игрового искусственного интеллекта для управления распорядком дня неигрового персонажа» (тема № 7, приказ № 9).</p>
+  <p class="noindent">1. Тема: «Разработка системы игрового искусственного интеллекта для управления распорядком дня неигрового персонажа» (тема № 9).</p>
   <p class="noindent">2. Срок представления работы к защите: «16» декабря 2026 г.</p>
   <p class="noindent">3. Содержание пояснительной записки: введение, обзор существующих подходов к моделированию распорядка дня NPC, проектирование архитектуры и принятые архитектурные решения (ADR), реализация на Unity 6 и Blender 5.3, экспериментальная оценка (Baseline vs Proposed и масштабируемость на 3–50 агентах), заключение, список использованных источников.</p>
   <p class="noindent">4. Перечень графического материала: компонентная архитектура системы, граф состояний FSM, план игровой локации и маршрутов NavMesh, диаграмма последовательности, скриншоты суточного цикла в Unity 6, графики A/B-сравнения, диаграмма Ганта и кривые масштабируемости.</p>
@@ -1147,7 +1147,7 @@ def main():
         "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ",
     ]
 
-    pdf_path = os.path.join(OUT_DIR, "Kursovaya_rabota_Tema_07_Evdokimov.pdf")
+    pdf_path = os.path.join(OUT_DIR, "Kursovaya_rabota_Tema_09_Evdokimov.pdf")
 
     # Двухпроходная сборка PDF: проход 1 узнаёт точные номера страниц, проход 2 вставляет их в СОДЕРЖАНИЕ!
     draft_toc = [(t, "0") for t in toc_titles]

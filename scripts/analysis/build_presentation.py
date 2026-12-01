@@ -4,7 +4,7 @@
 визуальной палитре проекта («Солнечный перекрёсток» — тёмный сланец, тёплый
 крем, терракота и золотой акцент).
 
-Выход: docs/defense/Presentation_Tema_07_Evdokimov.pptx
+Выход: docs/defense/Presentation_Tema_09_Evdokimov.pptx
 """
 
 import json
@@ -83,7 +83,7 @@ def add_header(slide, title_text, subtitle_text, page_num, total_pages=11):
     ftf = ft.text_frame
     ftf.margin_left = ftf.margin_top = ftf.margin_right = ftf.margin_bottom = 0
     fp = ftf.paragraphs[0]
-    fp.text = f"ВолгГТУ · ИИИ · Тема № 7 · Евдокимов Д. Д. (ИВТ-465)                                                                                                  {page_num} / {total_pages}"
+    fp.text = f"ВолгГТУ · ИИИ · Тема № 9 · Евдокимов Д. Д. (ИВТ-465)                                                                                                  {page_num} / {total_pages}"
     fp.font.name = FONT_MAIN
     fp.font.size = Pt(9.5)
     fp.font.color.rgb = C_TEXT_MUTE
@@ -209,7 +209,7 @@ def build_presentation():
     p.space_after = Pt(28)
 
     p = tf.add_paragraph()
-    p.text = "Выполнил: студент гр. ИВТ-465 Евдокимов Дмитрий Денисович\nРуководитель: Колесников Никита Сергеевич\nТема № 7 (№ 9 в приказе) · Волгоград, 2026"
+    p.text = "Выполнил: студент гр. ИВТ-465 Евдокимов Дмитрий Денисович\nРуководитель: Колесников Никита Сергеевич\nТема № 9 · Волгоград, 2026"
     p.font.name = FONT_MAIN
     p.font.size = Pt(12.5)
     p.font.color.rgb = C_TEXT_LT
@@ -399,7 +399,7 @@ def build_presentation():
     p2.font.size = Pt(11.5)
     p2.font.color.rgb = C_GOLD
 
-    out_pptx = os.path.join(OUT_DIR, "Presentation_Tema_07_Evdokimov.pptx")
+    out_pptx = os.path.join(OUT_DIR, "Presentation_Tema_09_Evdokimov.pptx")
     prs.save(out_pptx)
     print(f"[Slides] Saved 11-slide presentation to {out_pptx}")
 
