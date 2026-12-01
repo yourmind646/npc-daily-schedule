@@ -668,8 +668,6 @@ if (NavAgent.SetDestination(targetPos)) NavPathSuccessCount++;
         "Orkin J. Three States and a Plan: The A.I. of F.E.A.R. / J. Orkin // Game Developers Conference (GDC). — 2006. — P. 1–18.",
         "Burgess J. Modular Level Design and Radiant AI in The Elder Scrolls V: Skyrim / J. Burgess // Game Developers Conference (GDC). — 2013.",
         "Blender Foundation. Blender 5.3 Python API Documentation [Электронный ресурс]. — URL: https://docs.blender.org/api/current/ (дата обращения: 01.12.2026).",
-        "ГОСТ 7.32–2017. Система стандартов по информации, библиотечному и издательскому делу. Отчёт о научно-исследовательской работе. Структура и правила оформления. — М. : Стандартинформ, 2017. — 32 с.",
-        "ГОСТ Р 7.0.5–2008. Библиографическая ссылка. Общие требования и правила составления. — М. : Стандартинформ, 2008. — 24 с.",
         "Колесников Н. С. Шаблон репозитория курсовой работы по дисциплине «Игровой искусственный интеллект» (gameai-template-unity) [Электронный ресурс] / Н. С. Колесников ; ВолгГТУ. — URL: https://github.com/kolesnikov-vstu-gameai/gameai-template-unity (дата обращения: 01.12.2026).",
     ]
     for idx, src in enumerate(sources, 1):
@@ -1085,8 +1083,6 @@ if (NavAgent.SetDestination(targetPos)) NavPathSuccessCount++;</pre>
   <li>Orkin J. Three States and a Plan: The A.I. of F.E.A.R. / J. Orkin // Game Developers Conference (GDC). — 2006. — P. 1–18.</li>
   <li>Burgess J. Modular Level Design and Radiant AI in The Elder Scrolls V: Skyrim / J. Burgess // Game Developers Conference (GDC). — 2013.</li>
   <li>Blender Foundation. Blender 5.3 Python API Documentation [Электронный ресурс]. — URL: https://docs.blender.org/api/current/ (дата обращения: 01.12.2026).</li>
-  <li>ГОСТ 7.32–2017. Система стандартов по информации, библиотечному и издательскому делу. Отчёт о научно-исследовательской работе. Структура и правила оформления. — М. : Стандартинформ, 2017. — 32 с.</li>
-  <li>ГОСТ Р 7.0.5–2008. Библиографическая ссылка. Общие требования и правила составления. — М. : Стандартинформ, 2008. — 24 с.</li>
   <li>Колесников Н. С. Шаблон репозитория курсовой работы по дисциплине «Игровой искусственный интеллект» (gameai-template-unity) [Электронный ресурс] / Н. С. Колесников ; ВолгГТУ. — URL: https://github.com/kolesnikov-vstu-gameai/gameai-template-unity (дата обращения: 01.12.2026).</li>
 </ol>
 </body>
